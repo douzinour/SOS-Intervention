@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/imgSpecialite"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:src="@android:drawable/ic_menu_help"
+        android:contentDescription="Icone specialite"
+        android:layout_marginEnd="12dp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nom expert"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#17365D" />
+
+        <TextView
+            android:id="@+id/tvSpecialite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Specialite"
+            android:textSize="14sp"
+            android:textColor="#666666" />
+
+        <TextView
+            android:id="@+id/tvTarif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="45 DT/h"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#333333" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvDisponibilite"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:background="#4CAF50"
+        android:contentDescription="Disponibilite" />
+
+</LinearLayout>
