@@ -64,6 +64,16 @@ L'utilisateur peut également accéder aux actions suivantes :
 L'application permet de filtrer les experts selon leur disponibilité.
 
 Une présentation visuelle spécifique est appliquée aux experts indisponibles dont le tarif horaire est supérieur à 50 DT :
+## Environnement de développement
+
+Le projet a été réalisé avec :
+
+- **Android Studio :** environnement de développement.
+- **Java :** langage de programmation utilisé.
+- **XML :** conception des interfaces graphiques.
+- **Android SDK :** outils nécessaires au développement et à l'exécution de l'application.
+- **Git :** gestion des versions du projet.
+- **GitHub :** hébergement du code source.
 
 - La ligne de l'expert apparaît en gris clair.
 - Le tarif horaire apparaît en rouge et barré.
