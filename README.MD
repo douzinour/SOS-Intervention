@@ -38,3 +38,5 @@ L'application est organisée autour de quatre classes principales :
 - **MainActivity.java :** gère l'écran principal, la liste des experts et le filtrage selon leur disponibilité.
 - **DetailActivity.java :** affiche les informations détaillées d'un expert et permet d'utiliser les différentes actions.
 :::
+:::writing{variant="standard" id="84621"}
+## Modèle de données : Expert
