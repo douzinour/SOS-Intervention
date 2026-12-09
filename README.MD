@@ -41,3 +41,5 @@ L'application est organisée autour de quatre classes principales :
 :::writing{variant="standard" id="84621"}
 ## Modèle de données : Expert
 :::writing{variant="standard" id="84622"}
+:::writing{variant="standard" id="59382"}
+## Interface principale : MainActivity
