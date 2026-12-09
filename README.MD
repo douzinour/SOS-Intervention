@@ -59,3 +59,13 @@ L'utilisateur peut également accéder aux actions suivantes :
 - Appeler l'expert.
 - Consulter sa localisation sur une carte.
 - Préparer une demande de devis par e-mail.
+## Filtrage et affichage conditionnel
+
+L'application permet de filtrer les experts selon leur disponibilité.
+
+Une présentation visuelle spécifique est appliquée aux experts indisponibles dont le tarif horaire est supérieur à 50 DT :
+
+- La ligne de l'expert apparaît en gris clair.
+- Le tarif horaire apparaît en rouge et barré.
+
+Les experts disponibles restent affichés normalement, quel que soit leur tarif.
