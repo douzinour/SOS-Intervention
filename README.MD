@@ -1,0 +1,30 @@
+:::writing{variant="document" id="62841"}
+# SOS Intervention
+
+## Présentation du projet
+SOS Intervention est une application Android développée en Java dans le cadre d'un projet universitaire.
+
+Elle permet de consulter une liste d'experts spécialisés dans différents domaines d'intervention.
+
+## Fonctionnalités principales
+- Affichage d'une liste de 12 experts.
+- Filtrage des experts selon leur disponibilité.
+- Affichage des informations détaillées de chaque expert.
+- Appel téléphonique direct.
+- Localisation GPS des experts.
+- Demande de devis par e-mail.
+- Affichage conditionnel des tarifs selon la disponibilité.
+
+## Technologies utilisées
+- Java
+- Android Studio
+- XML
+- Git et GitHub
+
+## Développeur
+**Nour Douzi**
+
+**Filière :** 3ème année BI
+
+**Projet :** SOS Intervention
+:::
