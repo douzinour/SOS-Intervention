@@ -43,3 +43,19 @@ L'application est organisée autour de quatre classes principales :
 :::writing{variant="standard" id="84622"}
 :::writing{variant="standard" id="59382"}
 ## Interface principale : MainActivity
+## Fiche détaillée : DetailActivity
+
+La fiche détaillée présente les informations complètes de l'expert sélectionné :
+
+- Nom et spécialité.
+- Tarif horaire.
+- Numéro de téléphone.
+- Adresse e-mail.
+- Coordonnées GPS.
+- État de disponibilité.
+- Position de l'expert dans la liste affichée.
+
+L'utilisateur peut également accéder aux actions suivantes :
+- Appeler l'expert.
+- Consulter sa localisation sur une carte.
+- Préparer une demande de devis par e-mail.
