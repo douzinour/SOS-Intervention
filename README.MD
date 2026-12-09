@@ -28,3 +28,13 @@ Elle permet de consulter une liste d'experts spécialisés dans différents doma
 
 **Projet :** SOS Intervention
 :::
+:::writing{variant="standard" id="73519"}
+## Structure du projet
+
+L'application est organisée autour de quatre classes principales :
+
+- **Expert.java :** représente un expert et contient ses informations personnelles, sa spécialité, son tarif et sa disponibilité.
+- **ExpertAdapter.java :** assure l'affichage personnalisé des experts dans la liste.
+- **MainActivity.java :** gère l'écran principal, la liste des experts et le filtrage selon leur disponibilité.
+- **DetailActivity.java :** affiche les informations détaillées d'un expert et permet d'utiliser les différentes actions.
+:::
